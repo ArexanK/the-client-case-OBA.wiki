@@ -22,4 +22,13 @@ Verder thuis gewerkt aan wireframe op teldraw extension van VScode. Gestart met 
 
 ## vrijdag 30-09-2022
 
-Code review gedaan en verder met code, tweede bladzij persoonlijke homepage gemaakt en wiki aangevuld.
+Code review gedaan en verder met code, "tweede pagina" persoonlijke homepage gemaakt en wiki aangevuld.
+
+## Maandag 3-10-2022 
+niet veel kunnen doen wegens ziek zijn. "Tweede pagina" na login persoonlijke homepage is af alleen nog passende afbeeldingen toevoegen. 
+
+## Dinsdag 4-10-2022 
+Besloten om Grid & flexbox aan "tweede pagina" persoonlijke homepage toe te voegen als deeltaak, ik ga opnieuw aan deze pagina vandaag werken. 
+
+
+
