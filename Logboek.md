@@ -28,7 +28,9 @@ Code review gedaan en verder met code, "tweede pagina" persoonlijke homepage gem
 niet veel kunnen doen wegens ziek zijn. "Tweede pagina" na login persoonlijke homepage is af alleen nog passende afbeeldingen toevoegen. 
 
 ## Dinsdag 4-10-2022 
-Besloten om Grid & flexbox aan "tweede pagina" persoonlijke homepage toe te voegen als deeltaak, ik ga opnieuw aan deze pagina vandaag werken. 
+
+
+Woensdag 5-10-2022
 
 
 
