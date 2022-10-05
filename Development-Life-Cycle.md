@@ -1,7 +1,25 @@
 
 # 👀 Analyse
 
+Userstory 12: 
+De OBA leden willen graag een persoonlijke boekentips krijgen zodat ze worden gestimuleerd om meer te lezen. 
 
+Oba is nog niet volledig gedigitaliseerd en wilt graag ook focussen op de persoonlijke profiel van leden. Oba wilt een profiel maken waarbij leden toegang hebben tot leeromgeving, skills paspoort, abonnement, werkruimtes, boekentips. 
+
+
+Doel van Oba:
+*  Amsterdammers inspireren om te blijven leren
+* Oba gebruiker mogelijkheid geven op 1 keer in te loggen en vanuit daar alles te vinden
+*  Fysieke digitale activiteiten verbinden 
+* Toegang tot informatie van lidmaatschap 
+
+
+Richtlijnen voor toegankelijkheid:
+
+* Laagdrempelig 
+* Nederlands streeftaal
+* Efficient 
+* duidelijk en leesbaar 
 
 
 # 🎨 Ontwerp
@@ -28,8 +46,33 @@ Deeltaak: maken van een wireframe workflow.
 
 
 # 🔨 Bouwen
+
+In totaal heb ik 6 pagina's getekend en ben ik eerst begonnen met bouwen van een login pagina vervolgende persoonlijke homepage pagina en Boekentips pagina. 
+
+Ik heb eerst richtlijnen gevolgd voor toegankelijkheid om zodat ik dat gelijk kon implementeren. Ook heb ik me aan huisstijl gehouden van Oba. 
+
+
+Login page 
+
+
+Persoonlijke homepage 
+
+
+Boekentips page
+
+
+Boek page 
+
+
+
+
+
 ## 🥅 User Goal
-## 🎣 Fetching
+
+
+
+
+
 
 # 🔨 integreren
 
