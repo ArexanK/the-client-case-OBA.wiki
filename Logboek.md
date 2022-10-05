@@ -30,7 +30,7 @@ niet veel kunnen doen wegens ziek zijn. "Tweede pagina" na login persoonlijke ho
 ## Dinsdag 4-10-2022 
 
 
-Woensdag 5-10-2022
-
+## Woensdag 5-10-2022
+Bezig geweest met Layout css opdracht en Boekentips page. Typografie en leesbaarheid toegevoegd aan project. 
 
 
