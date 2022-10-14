@@ -52,16 +52,24 @@ In totaal heb ik 6 pagina's getekend en ben ik eerst begonnen met bouwen van een
 Ik heb eerst richtlijnen gevolgd voor toegankelijkheid om zodat ik dat gelijk kon implementeren. Ook heb ik me aan huisstijl gehouden van Oba. 
 
 
-Login page 
+1. Login page 
 
 
-Persoonlijke homepage 
+1. Persoonlijke homepage 
 
 
-Boekentips page
+1. Boekentips page
 
 
-Boek page 
+1. Boek page 
+
+1. reserveer pop up page
+
+1. mijn reserveringen page
+
+
+Ik ben begonnen met bouwen van een Log in page, vervolgens een oba persoonlijk profiel page gemaakt waar leden hun persoonlijk gegevens kunnen vinden zoals hun leeromgeving, skills paspoort, boekentips, reserven van studieruimte, verlengen van hun boeken etc. 
+
 
 
 
