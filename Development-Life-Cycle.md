@@ -34,9 +34,6 @@ Deeltaak: maken van een wireframe workflow.
 
 
 
-
-
-
 ## 👾 Wireframe - Wireflow
 
 
@@ -54,12 +51,9 @@ Ik heb eerst richtlijnen gevolgd voor toegankelijkheid om zodat ik dat gelijk ko
 
 1. Login page 
 
-
 1. Persoonlijke homepage 
 
-
 1. Boekentips page
-
 
 1. Boek page 
 
@@ -68,7 +62,17 @@ Ik heb eerst richtlijnen gevolgd voor toegankelijkheid om zodat ik dat gelijk ko
 1. mijn reserveringen page
 
 
-Ik ben begonnen met bouwen van een Log in page, vervolgens een oba persoonlijk profiel page gemaakt waar leden hun persoonlijk gegevens kunnen vinden zoals hun leeromgeving, skills paspoort, boekentips, reserven van studieruimte, verlengen van hun boeken etc. 
+Ik ben begonnen met bouwen van een Log in page, vervolgens een oba persoonlijk profiel page gemaakt waar leden hun persoonlijk gegevens kunnen vinden zoals hun leeromgeving, skills paspoort, boekentips, reserveren van studieruimte, verlengen van hun boeken etc. Vanuit daar heb ik de boekentips pagina gebouwd met titles -gerelateerde boeken- en -gelezen boeken- title logo - navaar menu- footer info. 
+
+codes die ik heb gebruikt:
+
+- navbar (menu)
+- logo title link
+- carousel slider (gerelateerde boeken)
+- slider (gelezen boeken)
+- footer (info van oba)
+
+
 
 
 
